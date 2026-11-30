@@ -1,0 +1,110 @@
+[
+  {
+    "id": "blk-105-1",
+    "story_id": "story-105",
+    "category": "environment",
+    "description": "Redis instance was not provisioned in staging; waited on an infrastructure ticket",
+    "blocked_hours": 3,
+    "reported_at": "2026-08-18T10:00:00Z",
+    "resolved_at": "2026-08-19T12:00:00Z"
+  },
+  {
+    "id": "blk-204-1",
+    "story_id": "story-204",
+    "category": "external_dependency",
+    "description": "Geocoding API key provisioning took two days",
+    "blocked_hours": 4,
+    "reported_at": "2026-08-18T10:00:00Z",
+    "resolved_at": "2026-08-19T12:00:00Z"
+  },
+  {
+    "id": "blk-206-1",
+    "story_id": "story-206",
+    "category": "technical",
+    "description": "Race condition reproduced under concurrent requests; row locking had to be redesigned",
+    "blocked_hours": 3,
+    "reported_at": "2026-08-20T10:00:00Z",
+    "resolved_at": "2026-08-21T12:00:00Z"
+  },
+  {
+    "id": "blk-109-1",
+    "story_id": "story-109",
+    "category": "technical",
+    "description": "Stale results after listing updates; the invalidation strategy was reworked",
+    "blocked_hours": 2,
+    "reported_at": "2026-09-02T10:00:00Z",
+    "resolved_at": "2026-09-03T12:00:00Z"
+  },
+  {
+    "id": "blk-208-1",
+    "story_id": "story-208",
+    "category": "external_dependency",
+    "description": "Payment sandbox outage blocked testing for a day",
+    "blocked_hours": 6,
+    "reported_at": "2026-09-02T10:00:00Z",
+    "resolved_at": "2026-09-03T12:00:00Z"
+  },
+  {
+    "id": "blk-208-2",
+    "story_id": "story-208",
+    "category": "requirement_change",
+    "description": "Deposit percentage changed after legal review",
+    "blocked_hours": 2,
+    "reported_at": "2026-09-02T10:00:00Z",
+    "resolved_at": "2026-09-03T12:00:00Z"
+  },
+  {
+    "id": "blk-115-1",
+    "story_id": "story-115",
+    "category": "technical_debt",
+    "description": "Legacy query helpers had no tests; coverage was added before migrating",
+    "blocked_hours": 3,
+    "reported_at": "2026-09-17T10:00:00Z",
+    "resolved_at": "2026-09-18T12:00:00Z"
+  },
+  {
+    "id": "blk-211-1",
+    "story_id": "story-211",
+    "category": "external_dependency",
+    "description": "Refund API behaved differently in the sandbox than documented",
+    "blocked_hours": 3,
+    "reported_at": "2026-09-16T10:00:00Z",
+    "resolved_at": "2026-09-17T12:00:00Z"
+  },
+  {
+    "id": "blk-117-1",
+    "story_id": "story-117",
+    "category": "external_dependency",
+    "description": "Geocoding API rate limit was hit during testing",
+    "blocked_hours": 3,
+    "reported_at": "2026-09-29T10:00:00Z",
+    "resolved_at": "2026-09-30T12:00:00Z"
+  },
+  {
+    "id": "blk-120-1",
+    "story_id": "story-120",
+    "category": "technical",
+    "description": "The issue only reproduced with a concurrent booking and read",
+    "blocked_hours": 2,
+    "reported_at": "2026-10-02T10:00:00Z",
+    "resolved_at": "2026-10-05T12:00:00Z"
+  },
+  {
+    "id": "blk-214-1",
+    "story_id": "story-214",
+    "category": "environment",
+    "description": "The webhook could not reach the local environment; a tunnel had to be set up",
+    "blocked_hours": 2,
+    "reported_at": "2026-09-30T10:00:00Z",
+    "resolved_at": "2026-10-01T12:00:00Z"
+  },
+  {
+    "id": "blk-123-1",
+    "story_id": "story-123",
+    "category": "technical",
+    "description": "SQLite full-text indexing behaved differently from the production database",
+    "blocked_hours": 3,
+    "reported_at": "2026-10-15T10:00:00Z",
+    "resolved_at": "2026-10-16T12:00:00Z"
+  }
+]

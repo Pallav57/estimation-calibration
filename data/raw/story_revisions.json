@@ -1,0 +1,201 @@
+[
+  {
+    "id": "rev-104-1",
+    "story_id": "story-104",
+    "field_name": "original_estimate_hours",
+    "old_value": 3,
+    "new_value": 4,
+    "changed_at": "2026-07-29T10:00:00Z"
+  },
+  {
+    "id": "rev-201-1",
+    "story_id": "story-201",
+    "field_name": "original_estimate_hours",
+    "old_value": 5,
+    "new_value": 6,
+    "changed_at": "2026-07-30T10:00:00Z"
+  },
+  {
+    "id": "rev-202-1",
+    "story_id": "story-202",
+    "field_name": "original_estimate_hours",
+    "old_value": 6,
+    "new_value": 8,
+    "changed_at": "2026-07-29T10:00:00Z"
+  },
+  {
+    "id": "rev-105-1",
+    "story_id": "story-105",
+    "field_name": "acceptance_criteria",
+    "old_value": [
+      "Apartment detail responses are served from Redis for 10 minutes",
+      "Cache can be disabled through configuration"
+    ],
+    "new_value": [
+      "Apartment detail responses are served from Redis for 10 minutes",
+      "Cache entry is invalidated when the apartment is updated",
+      "Cache can be disabled through configuration"
+    ],
+    "changed_at": "2026-08-18T14:00:00Z"
+  },
+  {
+    "id": "rev-206-1",
+    "story_id": "story-206",
+    "field_name": "original_estimate_hours",
+    "old_value": 3,
+    "new_value": 4,
+    "changed_at": "2026-08-13T10:00:00Z"
+  },
+  {
+    "id": "rev-109-1",
+    "story_id": "story-109",
+    "field_name": "original_estimate_hours",
+    "old_value": 3,
+    "new_value": 4,
+    "changed_at": "2026-08-26T10:00:00Z"
+  },
+  {
+    "id": "rev-109-2",
+    "story_id": "story-109",
+    "field_name": "acceptance_criteria",
+    "old_value": [
+      "Search responses for identical queries are cached for 5 minutes",
+      "Cache keys include all filter parameters"
+    ],
+    "new_value": [
+      "Search responses for identical queries are cached for 5 minutes",
+      "Cache keys include all filter parameters",
+      "Cached results are invalidated when a listing changes"
+    ],
+    "changed_at": "2026-09-02T14:00:00Z"
+  },
+  {
+    "id": "rev-208-1",
+    "story_id": "story-208",
+    "field_name": "story_points",
+    "old_value": 5,
+    "new_value": 8,
+    "changed_at": "2026-08-26T10:00:00Z"
+  },
+  {
+    "id": "rev-208-2",
+    "story_id": "story-208",
+    "field_name": "acceptance_criteria",
+    "old_value": [
+      "A deposit is charged when the booking is confirmed",
+      "Payment provider credentials come from configuration"
+    ],
+    "new_value": [
+      "A deposit is charged when the booking is confirmed",
+      "Failed payments leave the booking pending",
+      "Payment provider credentials come from configuration"
+    ],
+    "changed_at": "2026-09-02T14:00:00Z"
+  },
+  {
+    "id": "rev-113-1",
+    "story_id": "story-113",
+    "field_name": "acceptance_criteria",
+    "old_value": [
+      "Updating an apartment removes its cached detail entry",
+      "Invalidation failures are logged without failing the update"
+    ],
+    "new_value": [
+      "Updating an apartment removes its cached detail entry",
+      "Search cache entries containing the apartment are invalidated",
+      "Invalidation failures are logged without failing the update"
+    ],
+    "changed_at": "2026-09-15T14:00:00Z"
+  },
+  {
+    "id": "rev-115-1",
+    "story_id": "story-115",
+    "field_name": "original_estimate_hours",
+    "old_value": 4,
+    "new_value": 6,
+    "changed_at": "2026-09-10T10:00:00Z"
+  },
+  {
+    "id": "rev-211-1",
+    "story_id": "story-211",
+    "field_name": "original_estimate_hours",
+    "old_value": 5,
+    "new_value": 6,
+    "changed_at": "2026-09-09T10:00:00Z"
+  },
+  {
+    "id": "rev-117-1",
+    "story_id": "story-117",
+    "field_name": "original_estimate_hours",
+    "old_value": 4,
+    "new_value": 5,
+    "changed_at": "2026-09-24T10:00:00Z"
+  },
+  {
+    "id": "rev-119-1",
+    "story_id": "story-119",
+    "field_name": "story_points",
+    "old_value": 5,
+    "new_value": 8,
+    "changed_at": "2026-09-24T10:00:00Z"
+  },
+  {
+    "id": "rev-120-1",
+    "story_id": "story-120",
+    "field_name": "acceptance_criteria",
+    "old_value": [
+      "Creating or cancelling a booking invalidates the apartment cache entry"
+    ],
+    "new_value": [
+      "Creating or cancelling a booking invalidates the apartment cache entry",
+      "A regression test reproduces the stale read"
+    ],
+    "changed_at": "2026-10-02T14:00:00Z"
+  },
+  {
+    "id": "rev-214-1",
+    "story_id": "story-214",
+    "field_name": "acceptance_criteria",
+    "old_value": [
+      "The webhook verifies the provider signature",
+      "Booking status updates on payment success or failure"
+    ],
+    "new_value": [
+      "The webhook verifies the provider signature",
+      "Booking status updates on payment success or failure",
+      "Duplicate webhook deliveries are ignored"
+    ],
+    "changed_at": "2026-09-30T14:00:00Z"
+  },
+  {
+    "id": "rev-123-1",
+    "story_id": "story-123",
+    "field_name": "acceptance_criteria",
+    "old_value": [
+      "Keyword search matches title and description",
+      "Results are ranked by relevance"
+    ],
+    "new_value": [
+      "Keyword search matches title and description",
+      "Results are ranked by relevance",
+      "Keyword search works together with existing filters and cached results"
+    ],
+    "changed_at": "2026-10-15T14:00:00Z"
+  },
+  {
+    "id": "rev-125-1",
+    "story_id": "story-125",
+    "field_name": "original_estimate_hours",
+    "old_value": 2,
+    "new_value": 3,
+    "changed_at": "2026-10-08T10:00:00Z"
+  },
+  {
+    "id": "rev-219-1",
+    "story_id": "story-219",
+    "field_name": "original_estimate_hours",
+    "old_value": 5,
+    "new_value": 6,
+    "changed_at": "2026-10-07T10:00:00Z"
+  }
+]

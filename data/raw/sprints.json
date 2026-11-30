@@ -1,0 +1,100 @@
+[
+  {
+    "id": "team-backend-sprint-1",
+    "team_id": "team-backend",
+    "name": "Platform Backend Sprint 1",
+    "start_at": "2026-08-03T09:00:00Z",
+    "end_at": "2026-08-14T18:00:00Z"
+  },
+  {
+    "id": "team-backend-sprint-2",
+    "team_id": "team-backend",
+    "name": "Platform Backend Sprint 2",
+    "start_at": "2026-08-17T09:00:00Z",
+    "end_at": "2026-08-28T18:00:00Z"
+  },
+  {
+    "id": "team-backend-sprint-3",
+    "team_id": "team-backend",
+    "name": "Platform Backend Sprint 3",
+    "start_at": "2026-08-31T09:00:00Z",
+    "end_at": "2026-09-11T18:00:00Z"
+  },
+  {
+    "id": "team-backend-sprint-4",
+    "team_id": "team-backend",
+    "name": "Platform Backend Sprint 4",
+    "start_at": "2026-09-14T09:00:00Z",
+    "end_at": "2026-09-25T18:00:00Z"
+  },
+  {
+    "id": "team-backend-sprint-5",
+    "team_id": "team-backend",
+    "name": "Platform Backend Sprint 5",
+    "start_at": "2026-09-28T09:00:00Z",
+    "end_at": "2026-10-09T18:00:00Z"
+  },
+  {
+    "id": "team-backend-sprint-6",
+    "team_id": "team-backend",
+    "name": "Platform Backend Sprint 6",
+    "start_at": "2026-10-12T09:00:00Z",
+    "end_at": "2026-10-23T18:00:00Z"
+  },
+  {
+    "id": "team-backend-sprint-7",
+    "team_id": "team-backend",
+    "name": "Platform Backend Sprint 7",
+    "start_at": "2026-10-26T09:00:00Z",
+    "end_at": "2026-11-06T18:00:00Z"
+  },
+  {
+    "id": "team-integrations-sprint-1",
+    "team_id": "team-integrations",
+    "name": "Bookings & Integrations Sprint 1",
+    "start_at": "2026-08-03T09:00:00Z",
+    "end_at": "2026-08-14T18:00:00Z"
+  },
+  {
+    "id": "team-integrations-sprint-2",
+    "team_id": "team-integrations",
+    "name": "Bookings & Integrations Sprint 2",
+    "start_at": "2026-08-17T09:00:00Z",
+    "end_at": "2026-08-28T18:00:00Z"
+  },
+  {
+    "id": "team-integrations-sprint-3",
+    "team_id": "team-integrations",
+    "name": "Bookings & Integrations Sprint 3",
+    "start_at": "2026-08-31T09:00:00Z",
+    "end_at": "2026-09-11T18:00:00Z"
+  },
+  {
+    "id": "team-integrations-sprint-4",
+    "team_id": "team-integrations",
+    "name": "Bookings & Integrations Sprint 4",
+    "start_at": "2026-09-14T09:00:00Z",
+    "end_at": "2026-09-25T18:00:00Z"
+  },
+  {
+    "id": "team-integrations-sprint-5",
+    "team_id": "team-integrations",
+    "name": "Bookings & Integrations Sprint 5",
+    "start_at": "2026-09-28T09:00:00Z",
+    "end_at": "2026-10-09T18:00:00Z"
+  },
+  {
+    "id": "team-integrations-sprint-6",
+    "team_id": "team-integrations",
+    "name": "Bookings & Integrations Sprint 6",
+    "start_at": "2026-10-12T09:00:00Z",
+    "end_at": "2026-10-23T18:00:00Z"
+  },
+  {
+    "id": "team-integrations-sprint-7",
+    "team_id": "team-integrations",
+    "name": "Bookings & Integrations Sprint 7",
+    "start_at": "2026-10-26T09:00:00Z",
+    "end_at": "2026-11-06T18:00:00Z"
+  }
+]

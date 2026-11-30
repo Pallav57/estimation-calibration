@@ -1,0 +1,1820 @@
+[
+  {
+    "id": "pr-1",
+    "repo": "impactiq/property-api",
+    "pr_number": 1,
+    "title": "PROP-101: Create apartment listing endpoints",
+    "author_id": "eng-003",
+    "created_at": "2026-08-04T11:00:00Z",
+    "merged_at": "2026-08-04T15:00:00Z",
+    "commit_count": 6,
+    "review_comment_count": 4,
+    "story_links": [
+      {
+        "story_id": "story-101",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-1-f1",
+        "file_path": "property_api/apartments/models.py",
+        "change_type": "added",
+        "additions": 120,
+        "deletions": 0
+      },
+      {
+        "id": "pr-1-f2",
+        "file_path": "property_api/apartments/repository.py",
+        "change_type": "added",
+        "additions": 90,
+        "deletions": 0
+      },
+      {
+        "id": "pr-1-f3",
+        "file_path": "property_api/apartments/routes.py",
+        "change_type": "added",
+        "additions": 110,
+        "deletions": 0
+      },
+      {
+        "id": "pr-1-f4",
+        "file_path": "property_api/apartments/service.py",
+        "change_type": "added",
+        "additions": 70,
+        "deletions": 0
+      },
+      {
+        "id": "pr-1-f5",
+        "file_path": "tests/test_apartments.py",
+        "change_type": "added",
+        "additions": 80,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-2",
+    "repo": "impactiq/property-api",
+    "pr_number": 2,
+    "title": "PROP-102: Standardize API error responses",
+    "author_id": "eng-002",
+    "created_at": "2026-08-05T11:00:00Z",
+    "merged_at": "2026-08-05T15:00:00Z",
+    "commit_count": 3,
+    "review_comment_count": 2,
+    "story_links": [
+      {
+        "story_id": "story-102",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-2-f1",
+        "file_path": "property_api/common/errors.py",
+        "change_type": "added",
+        "additions": 60,
+        "deletions": 0
+      },
+      {
+        "id": "pr-2-f2",
+        "file_path": "property_api/main.py",
+        "change_type": "modified",
+        "additions": 15,
+        "deletions": 4
+      },
+      {
+        "id": "pr-2-f3",
+        "file_path": "property_api/apartments/routes.py",
+        "change_type": "modified",
+        "additions": 12,
+        "deletions": 8
+      }
+    ]
+  },
+  {
+    "id": "pr-3",
+    "repo": "impactiq/property-api",
+    "pr_number": 3,
+    "title": "PROP-103: Add pagination helper for list endpoints",
+    "author_id": "eng-003",
+    "created_at": "2026-08-06T11:00:00Z",
+    "merged_at": "2026-08-06T15:00:00Z",
+    "commit_count": 2,
+    "review_comment_count": 1,
+    "story_links": [
+      {
+        "story_id": "story-103",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-3-f1",
+        "file_path": "property_api/common/pagination.py",
+        "change_type": "added",
+        "additions": 45,
+        "deletions": 0
+      },
+      {
+        "id": "pr-3-f2",
+        "file_path": "property_api/apartments/routes.py",
+        "change_type": "modified",
+        "additions": 10,
+        "deletions": 3
+      }
+    ]
+  },
+  {
+    "id": "pr-4",
+    "repo": "impactiq/property-api",
+    "pr_number": 4,
+    "title": "PROP-104: Add basic apartment search by city",
+    "author_id": "eng-002",
+    "created_at": "2026-08-07T11:00:00Z",
+    "merged_at": "2026-08-07T15:00:00Z",
+    "commit_count": 4,
+    "review_comment_count": 3,
+    "story_links": [
+      {
+        "story_id": "story-104",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-4-f1",
+        "file_path": "property_api/search/routes.py",
+        "change_type": "added",
+        "additions": 50,
+        "deletions": 0
+      },
+      {
+        "id": "pr-4-f2",
+        "file_path": "property_api/search/service.py",
+        "change_type": "added",
+        "additions": 70,
+        "deletions": 0
+      },
+      {
+        "id": "pr-4-f3",
+        "file_path": "property_api/search/query_builder.py",
+        "change_type": "added",
+        "additions": 80,
+        "deletions": 0
+      },
+      {
+        "id": "pr-4-f4",
+        "file_path": "tests/test_search_api.py",
+        "change_type": "added",
+        "additions": 60,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-5",
+    "repo": "impactiq/property-api",
+    "pr_number": 5,
+    "title": "BOOK-201: Implement JWT authentication",
+    "author_id": "eng-006",
+    "created_at": "2026-08-04T11:00:00Z",
+    "merged_at": "2026-08-04T15:00:00Z",
+    "commit_count": 6,
+    "review_comment_count": 7,
+    "story_links": [
+      {
+        "story_id": "story-201",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-5-f1",
+        "file_path": "property_api/auth/tokens.py",
+        "change_type": "added",
+        "additions": 90,
+        "deletions": 0
+      },
+      {
+        "id": "pr-5-f2",
+        "file_path": "property_api/auth/dependencies.py",
+        "change_type": "added",
+        "additions": 50,
+        "deletions": 0
+      },
+      {
+        "id": "pr-5-f3",
+        "file_path": "property_api/auth/routes.py",
+        "change_type": "added",
+        "additions": 60,
+        "deletions": 0
+      },
+      {
+        "id": "pr-5-f4",
+        "file_path": "property_api/common/config.py",
+        "change_type": "modified",
+        "additions": 8,
+        "deletions": 1
+      }
+    ]
+  },
+  {
+    "id": "pr-6",
+    "repo": "impactiq/property-api",
+    "pr_number": 6,
+    "title": "BOOK-202: Create booking endpoint",
+    "author_id": "eng-005",
+    "created_at": "2026-08-05T11:00:00Z",
+    "merged_at": "2026-08-05T15:00:00Z",
+    "commit_count": 7,
+    "review_comment_count": 5,
+    "story_links": [
+      {
+        "story_id": "story-202",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-6-f1",
+        "file_path": "property_api/bookings/models.py",
+        "change_type": "added",
+        "additions": 70,
+        "deletions": 0
+      },
+      {
+        "id": "pr-6-f2",
+        "file_path": "property_api/bookings/service.py",
+        "change_type": "added",
+        "additions": 100,
+        "deletions": 0
+      },
+      {
+        "id": "pr-6-f3",
+        "file_path": "property_api/bookings/routes.py",
+        "change_type": "added",
+        "additions": 60,
+        "deletions": 0
+      },
+      {
+        "id": "pr-6-f4",
+        "file_path": "property_api/apartments/repository.py",
+        "change_type": "modified",
+        "additions": 20,
+        "deletions": 2
+      },
+      {
+        "id": "pr-6-f5",
+        "file_path": "tests/test_bookings.py",
+        "change_type": "added",
+        "additions": 70,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-7",
+    "repo": "impactiq/property-api",
+    "pr_number": 7,
+    "title": "PROP-105: Add Redis caching to apartment details endpoint",
+    "author_id": "eng-001",
+    "created_at": "2026-08-18T11:00:00Z",
+    "merged_at": "2026-08-19T15:00:00Z",
+    "commit_count": 8,
+    "review_comment_count": 9,
+    "story_links": [
+      {
+        "story_id": "story-105",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-7-f1",
+        "file_path": "property_api/caching/cache_client.py",
+        "change_type": "added",
+        "additions": 85,
+        "deletions": 0
+      },
+      {
+        "id": "pr-7-f2",
+        "file_path": "property_api/caching/decorators.py",
+        "change_type": "added",
+        "additions": 60,
+        "deletions": 0
+      },
+      {
+        "id": "pr-7-f3",
+        "file_path": "property_api/apartments/service.py",
+        "change_type": "modified",
+        "additions": 25,
+        "deletions": 6
+      },
+      {
+        "id": "pr-7-f4",
+        "file_path": "property_api/common/config.py",
+        "change_type": "modified",
+        "additions": 12,
+        "deletions": 0
+      },
+      {
+        "id": "pr-7-f5",
+        "file_path": "tests/test_caching.py",
+        "change_type": "added",
+        "additions": 70,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-8",
+    "repo": "impactiq/property-api",
+    "pr_number": 8,
+    "title": "PROP-106: Add price range filter to apartment search",
+    "author_id": "eng-002",
+    "created_at": "2026-08-19T11:00:00Z",
+    "merged_at": "2026-08-19T15:00:00Z",
+    "commit_count": 4,
+    "review_comment_count": 3,
+    "story_links": [
+      {
+        "story_id": "story-106",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-8-f1",
+        "file_path": "property_api/search/filters.py",
+        "change_type": "added",
+        "additions": 60,
+        "deletions": 0
+      },
+      {
+        "id": "pr-8-f2",
+        "file_path": "property_api/search/query_builder.py",
+        "change_type": "modified",
+        "additions": 30,
+        "deletions": 8
+      },
+      {
+        "id": "pr-8-f3",
+        "file_path": "property_api/search/routes.py",
+        "change_type": "modified",
+        "additions": 10,
+        "deletions": 2
+      },
+      {
+        "id": "pr-8-f4",
+        "file_path": "tests/test_search_api.py",
+        "change_type": "modified",
+        "additions": 40,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-9",
+    "repo": "impactiq/property-api",
+    "pr_number": 9,
+    "title": "PROP-108: Bug: apartment update returns 500 on missing optional fields",
+    "author_id": "eng-003",
+    "created_at": "2026-08-20T11:00:00Z",
+    "merged_at": "2026-08-20T15:00:00Z",
+    "commit_count": 2,
+    "review_comment_count": 1,
+    "story_links": [
+      {
+        "story_id": "story-108",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-9-f1",
+        "file_path": "property_api/apartments/service.py",
+        "change_type": "modified",
+        "additions": 12,
+        "deletions": 5
+      },
+      {
+        "id": "pr-9-f2",
+        "file_path": "tests/test_apartments.py",
+        "change_type": "modified",
+        "additions": 25,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-10",
+    "repo": "impactiq/property-api",
+    "pr_number": 10,
+    "title": "PROP-112: Add Prometheus metrics endpoint",
+    "author_id": "eng-003",
+    "created_at": "2026-08-21T11:00:00Z",
+    "merged_at": "2026-08-21T15:00:00Z",
+    "commit_count": 3,
+    "review_comment_count": 2,
+    "story_links": [
+      {
+        "story_id": "story-112",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-10-f1",
+        "file_path": "property_api/monitoring/metrics.py",
+        "change_type": "added",
+        "additions": 70,
+        "deletions": 0
+      },
+      {
+        "id": "pr-10-f2",
+        "file_path": "property_api/main.py",
+        "change_type": "modified",
+        "additions": 5,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-11",
+    "repo": "impactiq/property-api",
+    "pr_number": 11,
+    "title": "BOOK-204: Integrate geocoding API",
+    "author_id": "eng-004",
+    "created_at": "2026-08-18T11:00:00Z",
+    "merged_at": "2026-08-19T15:00:00Z",
+    "commit_count": 5,
+    "review_comment_count": 4,
+    "story_links": [
+      {
+        "story_id": "story-204",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-11-f1",
+        "file_path": "property_api/integrations/http_client.py",
+        "change_type": "added",
+        "additions": 70,
+        "deletions": 0
+      },
+      {
+        "id": "pr-11-f2",
+        "file_path": "property_api/integrations/geocoding_client.py",
+        "change_type": "added",
+        "additions": 90,
+        "deletions": 0
+      },
+      {
+        "id": "pr-11-f3",
+        "file_path": "property_api/common/config.py",
+        "change_type": "modified",
+        "additions": 6,
+        "deletions": 0
+      },
+      {
+        "id": "pr-11-f4",
+        "file_path": "tests/test_integrations.py",
+        "change_type": "added",
+        "additions": 60,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-12",
+    "repo": "impactiq/property-api",
+    "pr_number": 12,
+    "title": "BOOK-205: Booking confirmation email",
+    "author_id": "eng-005",
+    "created_at": "2026-08-19T11:00:00Z",
+    "merged_at": "2026-08-19T15:00:00Z",
+    "commit_count": 3,
+    "review_comment_count": 2,
+    "story_links": [
+      {
+        "story_id": "story-205",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-12-f1",
+        "file_path": "property_api/notifications/email.py",
+        "change_type": "added",
+        "additions": 60,
+        "deletions": 0
+      },
+      {
+        "id": "pr-12-f2",
+        "file_path": "property_api/notifications/service.py",
+        "change_type": "added",
+        "additions": 50,
+        "deletions": 0
+      },
+      {
+        "id": "pr-12-f3",
+        "file_path": "property_api/bookings/service.py",
+        "change_type": "modified",
+        "additions": 10,
+        "deletions": 1
+      }
+    ]
+  },
+  {
+    "id": "pr-13",
+    "repo": "impactiq/property-api",
+    "pr_number": 13,
+    "title": "BOOK-206: Prevent double booking of apartments",
+    "author_id": "eng-005",
+    "created_at": "2026-08-20T11:00:00Z",
+    "merged_at": "2026-08-21T15:00:00Z",
+    "commit_count": 9,
+    "review_comment_count": 11,
+    "story_links": [
+      {
+        "story_id": "story-206",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-13-f1",
+        "file_path": "property_api/bookings/service.py",
+        "change_type": "modified",
+        "additions": 60,
+        "deletions": 15
+      },
+      {
+        "id": "pr-13-f2",
+        "file_path": "property_api/bookings/models.py",
+        "change_type": "modified",
+        "additions": 15,
+        "deletions": 2
+      },
+      {
+        "id": "pr-13-f3",
+        "file_path": "tests/test_bookings.py",
+        "change_type": "modified",
+        "additions": 80,
+        "deletions": 5
+      }
+    ]
+  },
+  {
+    "id": "pr-14",
+    "repo": "impactiq/property-api",
+    "pr_number": 14,
+    "title": "PROP-107: Add request ID logging middleware",
+    "author_id": "eng-003",
+    "created_at": "2026-09-01T11:00:00Z",
+    "merged_at": "2026-09-01T15:00:00Z",
+    "commit_count": 2,
+    "review_comment_count": 1,
+    "story_links": [
+      {
+        "story_id": "story-107",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-14-f1",
+        "file_path": "property_api/common/logging.py",
+        "change_type": "added",
+        "additions": 40,
+        "deletions": 0
+      },
+      {
+        "id": "pr-14-f2",
+        "file_path": "property_api/main.py",
+        "change_type": "modified",
+        "additions": 6,
+        "deletions": 1
+      }
+    ]
+  },
+  {
+    "id": "pr-15",
+    "repo": "impactiq/property-api",
+    "pr_number": 15,
+    "title": "PROP-109: Cache search results for popular queries",
+    "author_id": "eng-001",
+    "created_at": "2026-09-02T11:00:00Z",
+    "merged_at": "2026-09-03T15:00:00Z",
+    "commit_count": 7,
+    "review_comment_count": 8,
+    "story_links": [
+      {
+        "story_id": "story-109",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-15-f1",
+        "file_path": "property_api/caching/decorators.py",
+        "change_type": "modified",
+        "additions": 35,
+        "deletions": 10
+      },
+      {
+        "id": "pr-15-f2",
+        "file_path": "property_api/caching/invalidation.py",
+        "change_type": "added",
+        "additions": 70,
+        "deletions": 0
+      },
+      {
+        "id": "pr-15-f3",
+        "file_path": "property_api/search/service.py",
+        "change_type": "modified",
+        "additions": 30,
+        "deletions": 8
+      },
+      {
+        "id": "pr-15-f4",
+        "file_path": "property_api/monitoring/metrics.py",
+        "change_type": "modified",
+        "additions": 15,
+        "deletions": 0
+      },
+      {
+        "id": "pr-15-f5",
+        "file_path": "tests/test_search_api.py",
+        "change_type": "modified",
+        "additions": 45,
+        "deletions": 3
+      },
+      {
+        "id": "pr-15-f6",
+        "file_path": "tests/test_caching.py",
+        "change_type": "modified",
+        "additions": 30,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-16",
+    "repo": "impactiq/property-api",
+    "pr_number": 16,
+    "title": "PROP-110: Add sorting by price and rating to search",
+    "author_id": "eng-002",
+    "created_at": "2026-09-03T11:00:00Z",
+    "merged_at": "2026-09-03T15:00:00Z",
+    "commit_count": 3,
+    "review_comment_count": 2,
+    "story_links": [
+      {
+        "story_id": "story-110",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-16-f1",
+        "file_path": "property_api/search/query_builder.py",
+        "change_type": "modified",
+        "additions": 25,
+        "deletions": 4
+      },
+      {
+        "id": "pr-16-f2",
+        "file_path": "property_api/search/routes.py",
+        "change_type": "modified",
+        "additions": 6,
+        "deletions": 1
+      },
+      {
+        "id": "pr-16-f3",
+        "file_path": "tests/test_search_api.py",
+        "change_type": "modified",
+        "additions": 20,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-17",
+    "repo": "impactiq/property-api",
+    "pr_number": 17,
+    "title": "PROP-111: Add apartment photo upload",
+    "author_id": "eng-003",
+    "created_at": "2026-09-04T11:00:00Z",
+    "merged_at": "2026-09-07T15:00:00Z",
+    "commit_count": 6,
+    "review_comment_count": 4,
+    "story_links": [
+      {
+        "story_id": "story-111",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-17-f1",
+        "file_path": "property_api/apartments/routes.py",
+        "change_type": "modified",
+        "additions": 40,
+        "deletions": 2
+      },
+      {
+        "id": "pr-17-f2",
+        "file_path": "property_api/apartments/service.py",
+        "change_type": "modified",
+        "additions": 45,
+        "deletions": 3
+      },
+      {
+        "id": "pr-17-f3",
+        "file_path": "property_api/apartments/models.py",
+        "change_type": "modified",
+        "additions": 15,
+        "deletions": 0
+      },
+      {
+        "id": "pr-17-f4",
+        "file_path": "tests/test_apartments.py",
+        "change_type": "modified",
+        "additions": 35,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-18",
+    "repo": "impactiq/property-api",
+    "pr_number": 18,
+    "title": "BOOK-207: Booking reminder notifications",
+    "author_id": "eng-005",
+    "created_at": "2026-09-01T11:00:00Z",
+    "merged_at": "2026-09-01T15:00:00Z",
+    "commit_count": 3,
+    "review_comment_count": 2,
+    "story_links": [
+      {
+        "story_id": "story-207",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-18-f1",
+        "file_path": "property_api/notifications/service.py",
+        "change_type": "modified",
+        "additions": 40,
+        "deletions": 3
+      },
+      {
+        "id": "pr-18-f2",
+        "file_path": "property_api/notifications/email.py",
+        "change_type": "modified",
+        "additions": 15,
+        "deletions": 2
+      },
+      {
+        "id": "pr-18-f3",
+        "file_path": "property_api/bookings/service.py",
+        "change_type": "modified",
+        "additions": 8,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-19",
+    "repo": "impactiq/property-api",
+    "pr_number": 19,
+    "title": "BOOK-208: Integrate payment gateway for booking deposits",
+    "author_id": "eng-004",
+    "created_at": "2026-09-02T11:00:00Z",
+    "merged_at": "2026-09-07T15:00:00Z",
+    "commit_count": 12,
+    "review_comment_count": 14,
+    "story_links": [
+      {
+        "story_id": "story-208",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-19-f1",
+        "file_path": "property_api/integrations/payment_gateway.py",
+        "change_type": "added",
+        "additions": 140,
+        "deletions": 0
+      },
+      {
+        "id": "pr-19-f2",
+        "file_path": "property_api/integrations/http_client.py",
+        "change_type": "modified",
+        "additions": 20,
+        "deletions": 4
+      },
+      {
+        "id": "pr-19-f3",
+        "file_path": "property_api/bookings/service.py",
+        "change_type": "modified",
+        "additions": 35,
+        "deletions": 6
+      },
+      {
+        "id": "pr-19-f4",
+        "file_path": "property_api/common/config.py",
+        "change_type": "modified",
+        "additions": 8,
+        "deletions": 0
+      },
+      {
+        "id": "pr-19-f5",
+        "file_path": "tests/test_integrations.py",
+        "change_type": "modified",
+        "additions": 60,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-20",
+    "repo": "impactiq/property-api",
+    "pr_number": 20,
+    "title": "BOOK-208: Integrate payment gateway for booking deposits",
+    "author_id": "eng-005",
+    "created_at": "2026-09-03T11:00:00Z",
+    "merged_at": "2026-09-07T15:00:00Z",
+    "commit_count": 2,
+    "review_comment_count": 3,
+    "story_links": [
+      {
+        "story_id": "story-208",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-20-f1",
+        "file_path": "property_api/bookings/routes.py",
+        "change_type": "modified",
+        "additions": 15,
+        "deletions": 3
+      },
+      {
+        "id": "pr-20-f2",
+        "file_path": "tests/test_bookings.py",
+        "change_type": "modified",
+        "additions": 30,
+        "deletions": 2
+      }
+    ]
+  },
+  {
+    "id": "pr-21",
+    "repo": "impactiq/property-api",
+    "pr_number": 21,
+    "title": "BOOK-209: Rate limit login attempts",
+    "author_id": "eng-006",
+    "created_at": "2026-09-03T11:00:00Z",
+    "merged_at": "2026-09-03T15:00:00Z",
+    "commit_count": 4,
+    "review_comment_count": 3,
+    "story_links": [
+      {
+        "story_id": "story-209",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-21-f1",
+        "file_path": "property_api/auth/routes.py",
+        "change_type": "modified",
+        "additions": 20,
+        "deletions": 3
+      },
+      {
+        "id": "pr-21-f2",
+        "file_path": "property_api/caching/cache_client.py",
+        "change_type": "modified",
+        "additions": 18,
+        "deletions": 2
+      },
+      {
+        "id": "pr-21-f3",
+        "file_path": "tests/test_auth.py",
+        "change_type": "added",
+        "additions": 45,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-22",
+    "repo": "impactiq/property-api",
+    "pr_number": 22,
+    "title": "PROP-113: Introduce cache invalidation on apartment updates",
+    "author_id": "eng-001",
+    "created_at": "2026-09-15T11:00:00Z",
+    "merged_at": "2026-09-15T15:00:00Z",
+    "commit_count": 5,
+    "review_comment_count": 5,
+    "story_links": [
+      {
+        "story_id": "story-113",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-22-f1",
+        "file_path": "property_api/caching/invalidation.py",
+        "change_type": "modified",
+        "additions": 40,
+        "deletions": 12
+      },
+      {
+        "id": "pr-22-f2",
+        "file_path": "property_api/apartments/service.py",
+        "change_type": "modified",
+        "additions": 18,
+        "deletions": 4
+      },
+      {
+        "id": "pr-22-f3",
+        "file_path": "property_api/search/service.py",
+        "change_type": "modified",
+        "additions": 6,
+        "deletions": 2
+      },
+      {
+        "id": "pr-22-f4",
+        "file_path": "tests/test_caching.py",
+        "change_type": "modified",
+        "additions": 35,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-23",
+    "repo": "impactiq/property-api",
+    "pr_number": 23,
+    "title": "PROP-114: Add amenities filter to apartment search",
+    "author_id": "eng-002",
+    "created_at": "2026-09-16T11:00:00Z",
+    "merged_at": "2026-09-16T15:00:00Z",
+    "commit_count": 6,
+    "review_comment_count": 7,
+    "story_links": [
+      {
+        "story_id": "story-114",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-23-f1",
+        "file_path": "property_api/search/filters.py",
+        "change_type": "modified",
+        "additions": 30,
+        "deletions": 4
+      },
+      {
+        "id": "pr-23-f2",
+        "file_path": "property_api/search/query_builder.py",
+        "change_type": "modified",
+        "additions": 20,
+        "deletions": 5
+      },
+      {
+        "id": "pr-23-f3",
+        "file_path": "property_api/caching/decorators.py",
+        "change_type": "modified",
+        "additions": 12,
+        "deletions": 3
+      },
+      {
+        "id": "pr-23-f4",
+        "file_path": "tests/test_search_api.py",
+        "change_type": "modified",
+        "additions": 30,
+        "deletions": 0
+      },
+      {
+        "id": "pr-23-f5",
+        "file_path": "tests/test_caching.py",
+        "change_type": "modified",
+        "additions": 10,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-24",
+    "repo": "impactiq/property-api",
+    "pr_number": 24,
+    "title": "PROP-115: Upgrade SQLAlchemy to 2.0 style queries",
+    "author_id": "eng-003",
+    "created_at": "2026-09-17T11:00:00Z",
+    "merged_at": "2026-09-18T15:00:00Z",
+    "commit_count": 9,
+    "review_comment_count": 6,
+    "story_links": [
+      {
+        "story_id": "story-115",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-24-f1",
+        "file_path": "property_api/apartments/repository.py",
+        "change_type": "modified",
+        "additions": 40,
+        "deletions": 35
+      },
+      {
+        "id": "pr-24-f2",
+        "file_path": "property_api/search/query_builder.py",
+        "change_type": "modified",
+        "additions": 30,
+        "deletions": 28
+      },
+      {
+        "id": "pr-24-f3",
+        "file_path": "property_api/common/db.py",
+        "change_type": "modified",
+        "additions": 15,
+        "deletions": 10
+      },
+      {
+        "id": "pr-24-f4",
+        "file_path": "property_api/bookings/service.py",
+        "change_type": "modified",
+        "additions": 10,
+        "deletions": 8
+      }
+    ]
+  },
+  {
+    "id": "pr-25",
+    "repo": "impactiq/property-api",
+    "pr_number": 25,
+    "title": "PROP-116: Improve search query performance with database indexes",
+    "author_id": "eng-002",
+    "created_at": "2026-09-18T11:00:00Z",
+    "merged_at": "2026-09-18T15:00:00Z",
+    "commit_count": 3,
+    "review_comment_count": 2,
+    "story_links": [
+      {
+        "story_id": "story-116",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-25-f1",
+        "file_path": "property_api/apartments/models.py",
+        "change_type": "modified",
+        "additions": 8,
+        "deletions": 1
+      },
+      {
+        "id": "pr-25-f2",
+        "file_path": "property_api/search/query_builder.py",
+        "change_type": "modified",
+        "additions": 12,
+        "deletions": 6
+      }
+    ]
+  },
+  {
+    "id": "pr-26",
+    "repo": "impactiq/property-api",
+    "pr_number": 26,
+    "title": "BOOK-210: Retry with backoff for external HTTP calls",
+    "author_id": "eng-004",
+    "created_at": "2026-09-15T11:00:00Z",
+    "merged_at": "2026-09-15T15:00:00Z",
+    "commit_count": 4,
+    "review_comment_count": 3,
+    "story_links": [
+      {
+        "story_id": "story-210",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-26-f1",
+        "file_path": "property_api/integrations/http_client.py",
+        "change_type": "modified",
+        "additions": 45,
+        "deletions": 10
+      },
+      {
+        "id": "pr-26-f2",
+        "file_path": "tests/test_integrations.py",
+        "change_type": "modified",
+        "additions": 35,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-27",
+    "repo": "impactiq/property-api",
+    "pr_number": 27,
+    "title": "BOOK-211: Cancel booking with refund",
+    "author_id": "eng-005",
+    "created_at": "2026-09-16T11:00:00Z",
+    "merged_at": "2026-09-17T15:00:00Z",
+    "commit_count": 8,
+    "review_comment_count": 10,
+    "story_links": [
+      {
+        "story_id": "story-211",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-27-f1",
+        "file_path": "property_api/bookings/service.py",
+        "change_type": "modified",
+        "additions": 50,
+        "deletions": 10
+      },
+      {
+        "id": "pr-27-f2",
+        "file_path": "property_api/bookings/routes.py",
+        "change_type": "modified",
+        "additions": 15,
+        "deletions": 2
+      },
+      {
+        "id": "pr-27-f3",
+        "file_path": "property_api/integrations/payment_gateway.py",
+        "change_type": "modified",
+        "additions": 40,
+        "deletions": 5
+      },
+      {
+        "id": "pr-27-f4",
+        "file_path": "property_api/notifications/service.py",
+        "change_type": "modified",
+        "additions": 10,
+        "deletions": 0
+      },
+      {
+        "id": "pr-27-f5",
+        "file_path": "tests/test_bookings.py",
+        "change_type": "modified",
+        "additions": 45,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-28",
+    "repo": "impactiq/property-api",
+    "pr_number": 28,
+    "title": "BOOK-212: Bug: token expiry not enforced on one endpoint",
+    "author_id": "eng-006",
+    "created_at": "2026-09-17T11:00:00Z",
+    "merged_at": "2026-09-17T15:00:00Z",
+    "commit_count": 2,
+    "review_comment_count": 1,
+    "story_links": [
+      {
+        "story_id": "story-212",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-28-f1",
+        "file_path": "property_api/auth/dependencies.py",
+        "change_type": "modified",
+        "additions": 10,
+        "deletions": 4
+      },
+      {
+        "id": "pr-28-f2",
+        "file_path": "tests/test_auth.py",
+        "change_type": "modified",
+        "additions": 20,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-29",
+    "repo": "impactiq/property-api",
+    "pr_number": 29,
+    "title": "PROP-117: Search apartments by neighbourhood",
+    "author_id": "eng-002",
+    "created_at": "2026-09-29T11:00:00Z",
+    "merged_at": "2026-09-30T15:00:00Z",
+    "commit_count": 8,
+    "review_comment_count": 9,
+    "story_links": [
+      {
+        "story_id": "story-117",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-29-f1",
+        "file_path": "property_api/search/filters.py",
+        "change_type": "modified",
+        "additions": 40,
+        "deletions": 6
+      },
+      {
+        "id": "pr-29-f2",
+        "file_path": "property_api/search/service.py",
+        "change_type": "modified",
+        "additions": 20,
+        "deletions": 4
+      },
+      {
+        "id": "pr-29-f3",
+        "file_path": "property_api/integrations/geocoding_client.py",
+        "change_type": "modified",
+        "additions": 25,
+        "deletions": 3
+      },
+      {
+        "id": "pr-29-f4",
+        "file_path": "property_api/caching/decorators.py",
+        "change_type": "modified",
+        "additions": 6,
+        "deletions": 1
+      },
+      {
+        "id": "pr-29-f5",
+        "file_path": "tests/test_search_api.py",
+        "change_type": "modified",
+        "additions": 35,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-30",
+    "repo": "impactiq/property-api",
+    "pr_number": 30,
+    "title": "PROP-118: Add cache hit and miss metrics",
+    "author_id": "eng-003",
+    "created_at": "2026-09-30T11:00:00Z",
+    "merged_at": "2026-09-30T15:00:00Z",
+    "commit_count": 3,
+    "review_comment_count": 2,
+    "story_links": [
+      {
+        "story_id": "story-118",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-30-f1",
+        "file_path": "property_api/caching/cache_client.py",
+        "change_type": "modified",
+        "additions": 20,
+        "deletions": 3
+      },
+      {
+        "id": "pr-30-f2",
+        "file_path": "property_api/monitoring/metrics.py",
+        "change_type": "modified",
+        "additions": 18,
+        "deletions": 0
+      },
+      {
+        "id": "pr-30-f3",
+        "file_path": "tests/test_caching.py",
+        "change_type": "modified",
+        "additions": 15,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-31",
+    "repo": "impactiq/property-api",
+    "pr_number": 31,
+    "title": "PROP-119: Add apartment availability calendar",
+    "author_id": "eng-003",
+    "created_at": "2026-10-01T11:00:00Z",
+    "merged_at": "2026-10-01T15:00:00Z",
+    "commit_count": 7,
+    "review_comment_count": 6,
+    "story_links": [
+      {
+        "story_id": "story-119",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-31-f1",
+        "file_path": "property_api/apartments/routes.py",
+        "change_type": "modified",
+        "additions": 25,
+        "deletions": 2
+      },
+      {
+        "id": "pr-31-f2",
+        "file_path": "property_api/apartments/service.py",
+        "change_type": "modified",
+        "additions": 40,
+        "deletions": 3
+      },
+      {
+        "id": "pr-31-f3",
+        "file_path": "property_api/bookings/service.py",
+        "change_type": "modified",
+        "additions": 20,
+        "deletions": 2
+      },
+      {
+        "id": "pr-31-f4",
+        "file_path": "tests/test_apartments.py",
+        "change_type": "modified",
+        "additions": 30,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-32",
+    "repo": "impactiq/property-api",
+    "pr_number": 32,
+    "title": "PROP-120: Bug: stale availability served from apartment cache",
+    "author_id": "eng-001",
+    "created_at": "2026-10-02T11:00:00Z",
+    "merged_at": "2026-10-05T15:00:00Z",
+    "commit_count": 4,
+    "review_comment_count": 4,
+    "story_links": [
+      {
+        "story_id": "story-120",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-32-f1",
+        "file_path": "property_api/caching/invalidation.py",
+        "change_type": "modified",
+        "additions": 20,
+        "deletions": 4
+      },
+      {
+        "id": "pr-32-f2",
+        "file_path": "property_api/bookings/service.py",
+        "change_type": "modified",
+        "additions": 8,
+        "deletions": 1
+      },
+      {
+        "id": "pr-32-f3",
+        "file_path": "tests/test_caching.py",
+        "change_type": "modified",
+        "additions": 25,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-33",
+    "repo": "impactiq/property-api",
+    "pr_number": 33,
+    "title": "BOOK-213: Cache geocoding lookups",
+    "author_id": "eng-004",
+    "created_at": "2026-09-29T11:00:00Z",
+    "merged_at": "2026-09-29T15:00:00Z",
+    "commit_count": 3,
+    "review_comment_count": 3,
+    "story_links": [
+      {
+        "story_id": "story-213",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-33-f1",
+        "file_path": "property_api/integrations/geocoding_client.py",
+        "change_type": "modified",
+        "additions": 25,
+        "deletions": 5
+      },
+      {
+        "id": "pr-33-f2",
+        "file_path": "property_api/caching/cache_client.py",
+        "change_type": "modified",
+        "additions": 6,
+        "deletions": 0
+      },
+      {
+        "id": "pr-33-f3",
+        "file_path": "tests/test_integrations.py",
+        "change_type": "modified",
+        "additions": 20,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-34",
+    "repo": "impactiq/property-api",
+    "pr_number": 34,
+    "title": "BOOK-214: Payment status webhook",
+    "author_id": "eng-004",
+    "created_at": "2026-09-30T11:00:00Z",
+    "merged_at": "2026-10-01T15:00:00Z",
+    "commit_count": 5,
+    "review_comment_count": 5,
+    "story_links": [
+      {
+        "story_id": "story-214",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-34-f1",
+        "file_path": "property_api/integrations/payment_gateway.py",
+        "change_type": "modified",
+        "additions": 35,
+        "deletions": 3
+      },
+      {
+        "id": "pr-34-f2",
+        "file_path": "property_api/bookings/routes.py",
+        "change_type": "modified",
+        "additions": 30,
+        "deletions": 0
+      },
+      {
+        "id": "pr-34-f3",
+        "file_path": "property_api/bookings/service.py",
+        "change_type": "modified",
+        "additions": 15,
+        "deletions": 2
+      },
+      {
+        "id": "pr-34-f4",
+        "file_path": "tests/test_integrations.py",
+        "change_type": "modified",
+        "additions": 30,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-35",
+    "repo": "impactiq/property-api",
+    "pr_number": 35,
+    "title": "PROP-121: Add TTL configuration for cached responses",
+    "author_id": "eng-003",
+    "created_at": "2026-10-13T11:00:00Z",
+    "merged_at": "2026-10-13T15:00:00Z",
+    "commit_count": 2,
+    "review_comment_count": 1,
+    "story_links": [
+      {
+        "story_id": "story-121",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-35-f1",
+        "file_path": "property_api/caching/cache_client.py",
+        "change_type": "modified",
+        "additions": 10,
+        "deletions": 4
+      },
+      {
+        "id": "pr-35-f2",
+        "file_path": "property_api/common/config.py",
+        "change_type": "modified",
+        "additions": 10,
+        "deletions": 2
+      }
+    ]
+  },
+  {
+    "id": "pr-36",
+    "repo": "impactiq/property-api",
+    "pr_number": 36,
+    "title": "PROP-122: Track search latency",
+    "author_id": "eng-002",
+    "created_at": "2026-10-14T11:00:00Z",
+    "merged_at": "2026-10-14T15:00:00Z",
+    "commit_count": 2,
+    "review_comment_count": 1,
+    "story_links": [
+      {
+        "story_id": "story-122",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-36-f1",
+        "file_path": "property_api/monitoring/metrics.py",
+        "change_type": "modified",
+        "additions": 10,
+        "deletions": 0
+      },
+      {
+        "id": "pr-36-f2",
+        "file_path": "property_api/search/service.py",
+        "change_type": "modified",
+        "additions": 8,
+        "deletions": 1
+      }
+    ]
+  },
+  {
+    "id": "pr-37",
+    "repo": "impactiq/property-api",
+    "pr_number": 37,
+    "title": "PROP-123: Full-text search on apartment descriptions",
+    "author_id": "eng-002",
+    "created_at": "2026-10-15T11:00:00Z",
+    "merged_at": "2026-10-16T15:00:00Z",
+    "commit_count": 9,
+    "review_comment_count": 10,
+    "story_links": [
+      {
+        "story_id": "story-123",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-37-f1",
+        "file_path": "property_api/search/query_builder.py",
+        "change_type": "modified",
+        "additions": 50,
+        "deletions": 12
+      },
+      {
+        "id": "pr-37-f2",
+        "file_path": "property_api/search/service.py",
+        "change_type": "modified",
+        "additions": 20,
+        "deletions": 5
+      },
+      {
+        "id": "pr-37-f3",
+        "file_path": "property_api/caching/decorators.py",
+        "change_type": "modified",
+        "additions": 8,
+        "deletions": 2
+      },
+      {
+        "id": "pr-37-f4",
+        "file_path": "tests/test_search_api.py",
+        "change_type": "modified",
+        "additions": 40,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-38",
+    "repo": "impactiq/property-api",
+    "pr_number": 38,
+    "title": "PROP-125: Validate apartment address on create",
+    "author_id": "eng-003",
+    "created_at": "2026-10-13T11:00:00Z",
+    "merged_at": "2026-10-13T15:00:00Z",
+    "commit_count": 4,
+    "review_comment_count": 3,
+    "story_links": [
+      {
+        "story_id": "story-125",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-38-f1",
+        "file_path": "property_api/apartments/service.py",
+        "change_type": "modified",
+        "additions": 20,
+        "deletions": 3
+      },
+      {
+        "id": "pr-38-f2",
+        "file_path": "property_api/integrations/geocoding_client.py",
+        "change_type": "modified",
+        "additions": 10,
+        "deletions": 2
+      },
+      {
+        "id": "pr-38-f3",
+        "file_path": "tests/test_apartments.py",
+        "change_type": "modified",
+        "additions": 20,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-39",
+    "repo": "impactiq/property-api",
+    "pr_number": 39,
+    "title": "BOOK-216: Notification preferences",
+    "author_id": "eng-005",
+    "created_at": "2026-10-13T11:00:00Z",
+    "merged_at": "2026-10-13T15:00:00Z",
+    "commit_count": 3,
+    "review_comment_count": 2,
+    "story_links": [
+      {
+        "story_id": "story-216",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-39-f1",
+        "file_path": "property_api/notifications/service.py",
+        "change_type": "modified",
+        "additions": 30,
+        "deletions": 5
+      },
+      {
+        "id": "pr-39-f2",
+        "file_path": "property_api/auth/routes.py",
+        "change_type": "modified",
+        "additions": 15,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-40",
+    "repo": "impactiq/property-api",
+    "pr_number": 40,
+    "title": "BOOK-217: Bug: duplicate confirmation emails",
+    "author_id": "eng-005",
+    "created_at": "2026-10-14T11:00:00Z",
+    "merged_at": "2026-10-14T15:00:00Z",
+    "commit_count": 3,
+    "review_comment_count": 2,
+    "story_links": [
+      {
+        "story_id": "story-217",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-40-f1",
+        "file_path": "property_api/notifications/service.py",
+        "change_type": "modified",
+        "additions": 15,
+        "deletions": 4
+      },
+      {
+        "id": "pr-40-f2",
+        "file_path": "tests/test_bookings.py",
+        "change_type": "modified",
+        "additions": 15,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-41",
+    "repo": "impactiq/property-api",
+    "pr_number": 41,
+    "title": "BOOK-218: Add circuit breaker to payment client",
+    "author_id": "eng-004",
+    "created_at": "2026-10-15T11:00:00Z",
+    "merged_at": "2026-10-15T15:00:00Z",
+    "commit_count": 4,
+    "review_comment_count": 4,
+    "story_links": [
+      {
+        "story_id": "story-218",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-41-f1",
+        "file_path": "property_api/integrations/http_client.py",
+        "change_type": "modified",
+        "additions": 30,
+        "deletions": 4
+      },
+      {
+        "id": "pr-41-f2",
+        "file_path": "property_api/integrations/payment_gateway.py",
+        "change_type": "modified",
+        "additions": 10,
+        "deletions": 2
+      },
+      {
+        "id": "pr-41-f3",
+        "file_path": "tests/test_integrations.py",
+        "change_type": "modified",
+        "additions": 25,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-42",
+    "repo": "impactiq/property-api",
+    "pr_number": 42,
+    "title": "BOOK-219: Role-based access for landlords",
+    "author_id": "eng-006",
+    "created_at": "2026-10-16T11:00:00Z",
+    "merged_at": "2026-10-16T15:00:00Z",
+    "commit_count": 6,
+    "review_comment_count": 6,
+    "story_links": [
+      {
+        "story_id": "story-219",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-42-f1",
+        "file_path": "property_api/auth/dependencies.py",
+        "change_type": "modified",
+        "additions": 30,
+        "deletions": 4
+      },
+      {
+        "id": "pr-42-f2",
+        "file_path": "property_api/apartments/routes.py",
+        "change_type": "modified",
+        "additions": 20,
+        "deletions": 6
+      },
+      {
+        "id": "pr-42-f3",
+        "file_path": "tests/test_auth.py",
+        "change_type": "modified",
+        "additions": 35,
+        "deletions": 0
+      }
+    ]
+  },
+  {
+    "id": "pr-43",
+    "repo": "impactiq/property-api",
+    "pr_number": 43,
+    "title": "BOOK-220: Add booking history endpoint",
+    "author_id": "eng-005",
+    "created_at": "2026-10-13T11:00:00Z",
+    "merged_at": "2026-10-13T15:00:00Z",
+    "commit_count": 2,
+    "review_comment_count": 1,
+    "story_links": [
+      {
+        "story_id": "story-220",
+        "link_source": "pr_title"
+      }
+    ],
+    "files": [
+      {
+        "id": "pr-43-f1",
+        "file_path": "property_api/bookings/routes.py",
+        "change_type": "modified",
+        "additions": 20,
+        "deletions": 0
+      },
+      {
+        "id": "pr-43-f2",
+        "file_path": "property_api/bookings/service.py",
+        "change_type": "modified",
+        "additions": 15,
+        "deletions": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,1432 @@
+[
+  {
+    "id": "story-101",
+    "jira_key": "PROP-101",
+    "title": "Create apartment listing endpoints",
+    "description": "Expose CRUD endpoints for apartment listings with request validation.",
+    "acceptance_criteria": [
+      "Landlords can create, read, update and delete listings",
+      "Invalid payloads return 422 with field errors",
+      "Listings are persisted with created and updated timestamps"
+    ],
+    "issue_type": "story",
+    "category": "feature",
+    "labels": [
+      "python",
+      "fastapi",
+      "sqlalchemy"
+    ],
+    "components": [
+      "apartments"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-1",
+    "assignee_id": "eng-003",
+    "story_points": 5,
+    "original_estimate_hours": 8,
+    "actual_effort_hours": 9,
+    "status": "completed",
+    "created_at": "2026-07-29T10:00:00Z",
+    "started_at": "2026-08-03T09:00:00Z",
+    "completed_at": "2026-08-04T17:30:00Z"
+  },
+  {
+    "id": "story-102",
+    "jira_key": "PROP-102",
+    "title": "Standardize API error responses",
+    "description": "Return a consistent error envelope across all endpoints.",
+    "acceptance_criteria": [
+      "All errors return code, message and details",
+      "Unhandled exceptions are logged and return a 500 envelope"
+    ],
+    "issue_type": "story",
+    "category": "maintenance",
+    "labels": [
+      "python",
+      "fastapi"
+    ],
+    "components": [
+      "common"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-1",
+    "assignee_id": "eng-002",
+    "story_points": 3,
+    "original_estimate_hours": 4,
+    "actual_effort_hours": 5,
+    "status": "completed",
+    "created_at": "2026-07-28T10:00:00Z",
+    "started_at": "2026-08-04T09:00:00Z",
+    "completed_at": "2026-08-05T17:30:00Z"
+  },
+  {
+    "id": "story-103",
+    "jira_key": "PROP-103",
+    "title": "Add pagination helper for list endpoints",
+    "description": "Reusable limit/offset pagination for list responses.",
+    "acceptance_criteria": [
+      "List endpoints accept limit and offset",
+      "Responses include the total count"
+    ],
+    "issue_type": "story",
+    "category": "feature",
+    "labels": [
+      "python",
+      "fastapi"
+    ],
+    "components": [
+      "common"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-1",
+    "assignee_id": "eng-003",
+    "story_points": 2,
+    "original_estimate_hours": 2,
+    "actual_effort_hours": 2.5,
+    "status": "completed",
+    "created_at": "2026-07-29T10:00:00Z",
+    "started_at": "2026-08-05T09:00:00Z",
+    "completed_at": "2026-08-06T17:30:00Z"
+  },
+  {
+    "id": "story-104",
+    "jira_key": "PROP-104",
+    "title": "Add basic apartment search by city",
+    "description": "Allow guests to search apartments by city name.",
+    "acceptance_criteria": [
+      "Search endpoint filters apartments by city",
+      "Results are paginated"
+    ],
+    "issue_type": "story",
+    "category": "feature",
+    "labels": [
+      "python",
+      "fastapi",
+      "sqlalchemy"
+    ],
+    "components": [
+      "search"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-1",
+    "assignee_id": "eng-002",
+    "story_points": 3,
+    "original_estimate_hours": 4,
+    "actual_effort_hours": 5,
+    "status": "completed",
+    "created_at": "2026-07-28T10:00:00Z",
+    "started_at": "2026-08-06T09:00:00Z",
+    "completed_at": "2026-08-07T17:30:00Z"
+  },
+  {
+    "id": "story-201",
+    "jira_key": "BOOK-201",
+    "title": "Implement JWT authentication",
+    "description": "Issue and validate JWT access tokens for API users.",
+    "acceptance_criteria": [
+      "Users can log in and receive an access token",
+      "Protected endpoints reject missing or invalid tokens",
+      "Tokens expire after a configurable period"
+    ],
+    "issue_type": "story",
+    "category": "security",
+    "labels": [
+      "python",
+      "fastapi",
+      "jwt"
+    ],
+    "components": [
+      "auth"
+    ],
+    "team_id": "team-integrations",
+    "sprint_id": "team-integrations-sprint-1",
+    "assignee_id": "eng-006",
+    "story_points": 5,
+    "original_estimate_hours": 6,
+    "actual_effort_hours": 8,
+    "status": "completed",
+    "created_at": "2026-07-29T10:00:00Z",
+    "started_at": "2026-08-03T09:00:00Z",
+    "completed_at": "2026-08-04T17:30:00Z"
+  },
+  {
+    "id": "story-202",
+    "jira_key": "BOOK-202",
+    "title": "Create booking endpoint",
+    "description": "Allow guests to book an apartment for a date range.",
+    "acceptance_criteria": [
+      "Guests can create a booking with check-in and check-out dates",
+      "Bookings reference an existing apartment",
+      "Invalid date ranges are rejected"
+    ],
+    "issue_type": "story",
+    "category": "feature",
+    "labels": [
+      "python",
+      "fastapi",
+      "sqlalchemy"
+    ],
+    "components": [
+      "bookings"
+    ],
+    "team_id": "team-integrations",
+    "sprint_id": "team-integrations-sprint-1",
+    "assignee_id": "eng-005",
+    "story_points": 5,
+    "original_estimate_hours": 8,
+    "actual_effort_hours": 10,
+    "status": "completed",
+    "created_at": "2026-07-28T10:00:00Z",
+    "started_at": "2026-08-04T09:00:00Z",
+    "completed_at": "2026-08-05T17:30:00Z"
+  },
+  {
+    "id": "story-203",
+    "jira_key": "BOOK-203",
+    "title": "Spike: evaluate payment providers",
+    "description": "Compare payment providers for booking deposits and refunds and recommend one.",
+    "acceptance_criteria": [
+      "Written comparison of at least three providers",
+      "Recommendation with an integration effort estimate"
+    ],
+    "issue_type": "spike",
+    "category": "research",
+    "labels": [
+      "payments-api"
+    ],
+    "components": [
+      "integrations"
+    ],
+    "team_id": "team-integrations",
+    "sprint_id": "team-integrations-sprint-1",
+    "assignee_id": "eng-004",
+    "story_points": 3,
+    "original_estimate_hours": 4,
+    "actual_effort_hours": 4,
+    "status": "completed",
+    "created_at": "2026-07-29T10:00:00Z",
+    "started_at": "2026-08-05T09:00:00Z",
+    "completed_at": "2026-08-06T17:30:00Z"
+  },
+  {
+    "id": "story-105",
+    "jira_key": "PROP-105",
+    "title": "Add Redis caching to apartment details endpoint",
+    "description": "Cache apartment detail responses to reduce database load on popular listings.",
+    "acceptance_criteria": [
+      "Apartment detail responses are served from Redis for 10 minutes",
+      "Cache entry is invalidated when the apartment is updated",
+      "Cache can be disabled through configuration"
+    ],
+    "issue_type": "story",
+    "category": "performance",
+    "labels": [
+      "python",
+      "fastapi",
+      "redis"
+    ],
+    "components": [
+      "apartments",
+      "caching"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-2",
+    "assignee_id": "eng-001",
+    "story_points": 3,
+    "original_estimate_hours": 4,
+    "actual_effort_hours": 7,
+    "status": "completed",
+    "created_at": "2026-08-12T10:00:00Z",
+    "started_at": "2026-08-17T09:00:00Z",
+    "completed_at": "2026-08-19T17:30:00Z"
+  },
+  {
+    "id": "story-106",
+    "jira_key": "PROP-106",
+    "title": "Add price range filter to apartment search",
+    "description": "Filter search results by minimum and maximum nightly price.",
+    "acceptance_criteria": [
+      "Search accepts min_price and max_price",
+      "Invalid ranges return 422",
+      "Price filter combines with city search"
+    ],
+    "issue_type": "story",
+    "category": "feature",
+    "labels": [
+      "python",
+      "fastapi",
+      "sqlalchemy"
+    ],
+    "components": [
+      "search"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-2",
+    "assignee_id": "eng-002",
+    "story_points": 3,
+    "original_estimate_hours": 4,
+    "actual_effort_hours": 6,
+    "status": "completed",
+    "created_at": "2026-08-11T10:00:00Z",
+    "started_at": "2026-08-18T09:00:00Z",
+    "completed_at": "2026-08-19T17:30:00Z"
+  },
+  {
+    "id": "story-108",
+    "jira_key": "PROP-108",
+    "title": "Bug: apartment update returns 500 on missing optional fields",
+    "description": "PATCH on apartments fails when optional fields are omitted from the payload.",
+    "acceptance_criteria": [
+      "PATCH with a partial payload updates only the provided fields",
+      "A regression test covers partial updates"
+    ],
+    "issue_type": "bug",
+    "category": "maintenance",
+    "labels": [
+      "python",
+      "fastapi"
+    ],
+    "components": [
+      "apartments"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-2",
+    "assignee_id": "eng-003",
+    "story_points": 1,
+    "original_estimate_hours": 1,
+    "actual_effort_hours": 2,
+    "status": "completed",
+    "created_at": "2026-08-12T10:00:00Z",
+    "started_at": "2026-08-19T09:00:00Z",
+    "completed_at": "2026-08-20T17:30:00Z"
+  },
+  {
+    "id": "story-112",
+    "jira_key": "PROP-112",
+    "title": "Add Prometheus metrics endpoint",
+    "description": "Expose application metrics for scraping by the monitoring stack.",
+    "acceptance_criteria": [
+      "/metrics exposes request counts and latencies",
+      "The metrics endpoint does not require authentication"
+    ],
+    "issue_type": "story",
+    "category": "infrastructure",
+    "labels": [
+      "python",
+      "prometheus"
+    ],
+    "components": [
+      "monitoring"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-2",
+    "assignee_id": "eng-003",
+    "story_points": 3,
+    "original_estimate_hours": 4,
+    "actual_effort_hours": 5,
+    "status": "completed",
+    "created_at": "2026-08-11T10:00:00Z",
+    "started_at": "2026-08-20T09:00:00Z",
+    "completed_at": "2026-08-21T17:30:00Z"
+  },
+  {
+    "id": "story-204",
+    "jira_key": "BOOK-204",
+    "title": "Integrate geocoding API",
+    "description": "Resolve apartment addresses to coordinates using an external geocoding API.",
+    "acceptance_criteria": [
+      "Addresses are resolved to latitude and longitude",
+      "Geocoding failures are logged and do not block saving",
+      "The API key is read from configuration"
+    ],
+    "issue_type": "story",
+    "category": "integration",
+    "labels": [
+      "python",
+      "httpx",
+      "geocoding-api"
+    ],
+    "components": [
+      "integrations"
+    ],
+    "team_id": "team-integrations",
+    "sprint_id": "team-integrations-sprint-2",
+    "assignee_id": "eng-004",
+    "story_points": 5,
+    "original_estimate_hours": 5,
+    "actual_effort_hours": 8,
+    "status": "completed",
+    "created_at": "2026-08-12T10:00:00Z",
+    "started_at": "2026-08-17T09:00:00Z",
+    "completed_at": "2026-08-19T17:30:00Z"
+  },
+  {
+    "id": "story-205",
+    "jira_key": "BOOK-205",
+    "title": "Booking confirmation email",
+    "description": "Send a confirmation email when a booking is created.",
+    "acceptance_criteria": [
+      "Guest receives an email with the booking details",
+      "Email failures do not fail the booking"
+    ],
+    "issue_type": "story",
+    "category": "feature",
+    "labels": [
+      "python",
+      "smtp"
+    ],
+    "components": [
+      "notifications",
+      "bookings"
+    ],
+    "team_id": "team-integrations",
+    "sprint_id": "team-integrations-sprint-2",
+    "assignee_id": "eng-005",
+    "story_points": 2,
+    "original_estimate_hours": 3,
+    "actual_effort_hours": 4,
+    "status": "completed",
+    "created_at": "2026-08-11T10:00:00Z",
+    "started_at": "2026-08-18T09:00:00Z",
+    "completed_at": "2026-08-19T17:30:00Z"
+  },
+  {
+    "id": "story-206",
+    "jira_key": "BOOK-206",
+    "title": "Prevent double booking of apartments",
+    "description": "Reject bookings that overlap an existing booking for the same apartment.",
+    "acceptance_criteria": [
+      "Overlapping bookings are rejected with 409",
+      "Concurrent requests cannot create overlapping bookings"
+    ],
+    "issue_type": "story",
+    "category": "feature",
+    "labels": [
+      "python",
+      "sqlalchemy"
+    ],
+    "components": [
+      "bookings"
+    ],
+    "team_id": "team-integrations",
+    "sprint_id": "team-integrations-sprint-2",
+    "assignee_id": "eng-005",
+    "story_points": 3,
+    "original_estimate_hours": 4,
+    "actual_effort_hours": 9,
+    "status": "completed",
+    "created_at": "2026-08-12T10:00:00Z",
+    "started_at": "2026-08-19T09:00:00Z",
+    "completed_at": "2026-08-21T17:30:00Z"
+  },
+  {
+    "id": "story-107",
+    "jira_key": "PROP-107",
+    "title": "Add request ID logging middleware",
+    "description": "Attach a request ID to each request and include it in log lines.",
+    "acceptance_criteria": [
+      "Every response includes an X-Request-ID header",
+      "Log lines include the request ID"
+    ],
+    "issue_type": "story",
+    "category": "maintenance",
+    "labels": [
+      "python",
+      "fastapi"
+    ],
+    "components": [
+      "common"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-3",
+    "assignee_id": "eng-003",
+    "story_points": 2,
+    "original_estimate_hours": 2,
+    "actual_effort_hours": 3,
+    "status": "completed",
+    "created_at": "2026-08-26T10:00:00Z",
+    "started_at": "2026-08-31T09:00:00Z",
+    "completed_at": "2026-09-01T17:30:00Z"
+  },
+  {
+    "id": "story-109",
+    "jira_key": "PROP-109",
+    "title": "Cache search results for popular queries",
+    "description": "Cache search responses for frequently used query combinations to improve response time.",
+    "acceptance_criteria": [
+      "Search responses for identical queries are cached for 5 minutes",
+      "Cache keys include all filter parameters",
+      "Cached results are invalidated when a listing changes"
+    ],
+    "issue_type": "story",
+    "category": "performance",
+    "labels": [
+      "python",
+      "fastapi",
+      "redis"
+    ],
+    "components": [
+      "search",
+      "caching"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-3",
+    "assignee_id": "eng-001",
+    "story_points": 5,
+    "original_estimate_hours": 4,
+    "actual_effort_hours": 8,
+    "status": "completed",
+    "created_at": "2026-08-25T10:00:00Z",
+    "started_at": "2026-09-01T09:00:00Z",
+    "completed_at": "2026-09-03T17:30:00Z"
+  },
+  {
+    "id": "story-110",
+    "jira_key": "PROP-110",
+    "title": "Add sorting by price and rating to search",
+    "description": "Allow guests to sort search results by price or rating.",
+    "acceptance_criteria": [
+      "Search accepts a sort parameter",
+      "Default sort order is unchanged"
+    ],
+    "issue_type": "story",
+    "category": "feature",
+    "labels": [
+      "python",
+      "sqlalchemy"
+    ],
+    "components": [
+      "search"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-3",
+    "assignee_id": "eng-002",
+    "story_points": 2,
+    "original_estimate_hours": 3,
+    "actual_effort_hours": 4,
+    "status": "completed",
+    "created_at": "2026-08-26T10:00:00Z",
+    "started_at": "2026-09-02T09:00:00Z",
+    "completed_at": "2026-09-03T17:30:00Z"
+  },
+  {
+    "id": "story-111",
+    "jira_key": "PROP-111",
+    "title": "Add apartment photo upload",
+    "description": "Landlords can upload photos for a listing.",
+    "acceptance_criteria": [
+      "Landlords can upload up to 10 photos",
+      "Only JPEG and PNG files are accepted",
+      "Photos are returned with apartment details"
+    ],
+    "issue_type": "story",
+    "category": "feature",
+    "labels": [
+      "python",
+      "fastapi"
+    ],
+    "components": [
+      "apartments"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-3",
+    "assignee_id": "eng-003",
+    "story_points": 5,
+    "original_estimate_hours": 6,
+    "actual_effort_hours": 9,
+    "status": "completed",
+    "created_at": "2026-08-25T10:00:00Z",
+    "started_at": "2026-09-03T09:00:00Z",
+    "completed_at": "2026-09-07T17:30:00Z"
+  },
+  {
+    "id": "story-207",
+    "jira_key": "BOOK-207",
+    "title": "Booking reminder notifications",
+    "description": "Remind guests by email one day before check-in.",
+    "acceptance_criteria": [
+      "A reminder email is sent 24 hours before check-in",
+      "Cancelled bookings do not receive reminders"
+    ],
+    "issue_type": "story",
+    "category": "feature",
+    "labels": [
+      "python",
+      "smtp"
+    ],
+    "components": [
+      "notifications"
+    ],
+    "team_id": "team-integrations",
+    "sprint_id": "team-integrations-sprint-3",
+    "assignee_id": "eng-005",
+    "story_points": 3,
+    "original_estimate_hours": 4,
+    "actual_effort_hours": 5,
+    "status": "completed",
+    "created_at": "2026-08-26T10:00:00Z",
+    "started_at": "2026-08-31T09:00:00Z",
+    "completed_at": "2026-09-01T17:30:00Z"
+  },
+  {
+    "id": "story-208",
+    "jira_key": "BOOK-208",
+    "title": "Integrate payment gateway for booking deposits",
+    "description": "Collect a deposit through the payment provider when a booking is created.",
+    "acceptance_criteria": [
+      "A deposit is charged when the booking is confirmed",
+      "Failed payments leave the booking pending",
+      "Payment provider credentials come from configuration"
+    ],
+    "issue_type": "story",
+    "category": "integration",
+    "labels": [
+      "python",
+      "httpx",
+      "payments-api"
+    ],
+    "components": [
+      "integrations",
+      "bookings"
+    ],
+    "team_id": "team-integrations",
+    "sprint_id": "team-integrations-sprint-3",
+    "assignee_id": "eng-004",
+    "story_points": 8,
+    "original_estimate_hours": 10,
+    "actual_effort_hours": 16,
+    "status": "completed",
+    "created_at": "2026-08-25T10:00:00Z",
+    "started_at": "2026-09-01T09:00:00Z",
+    "completed_at": "2026-09-07T17:30:00Z"
+  },
+  {
+    "id": "story-209",
+    "jira_key": "BOOK-209",
+    "title": "Rate limit login attempts",
+    "description": "Block brute-force login attempts by limiting failed logins per account.",
+    "acceptance_criteria": [
+      "More than 5 failed logins in 10 minutes returns 429",
+      "The counter resets after a successful login"
+    ],
+    "issue_type": "story",
+    "category": "security",
+    "labels": [
+      "python",
+      "redis"
+    ],
+    "components": [
+      "auth",
+      "caching"
+    ],
+    "team_id": "team-integrations",
+    "sprint_id": "team-integrations-sprint-3",
+    "assignee_id": "eng-006",
+    "story_points": 3,
+    "original_estimate_hours": 3,
+    "actual_effort_hours": 5,
+    "status": "completed",
+    "created_at": "2026-08-26T10:00:00Z",
+    "started_at": "2026-09-02T09:00:00Z",
+    "completed_at": "2026-09-03T17:30:00Z"
+  },
+  {
+    "id": "story-113",
+    "jira_key": "PROP-113",
+    "title": "Introduce cache invalidation on apartment updates",
+    "description": "Invalidate cached apartment and search entries when a listing changes.",
+    "acceptance_criteria": [
+      "Updating an apartment removes its cached detail entry",
+      "Search cache entries containing the apartment are invalidated",
+      "Invalidation failures are logged without failing the update"
+    ],
+    "issue_type": "story",
+    "category": "performance",
+    "labels": [
+      "python",
+      "redis"
+    ],
+    "components": [
+      "caching",
+      "apartments"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-4",
+    "assignee_id": "eng-001",
+    "story_points": 3,
+    "original_estimate_hours": 3,
+    "actual_effort_hours": 6,
+    "status": "completed",
+    "created_at": "2026-09-09T10:00:00Z",
+    "started_at": "2026-09-14T09:00:00Z",
+    "completed_at": "2026-09-15T17:30:00Z"
+  },
+  {
+    "id": "story-114",
+    "jira_key": "PROP-114",
+    "title": "Add amenities filter to apartment search",
+    "description": "Filter search results by amenities such as parking or Wi-Fi.",
+    "acceptance_criteria": [
+      "Search accepts one or more amenities",
+      "Only apartments with all requested amenities are returned"
+    ],
+    "issue_type": "story",
+    "category": "feature",
+    "labels": [
+      "python",
+      "sqlalchemy"
+    ],
+    "components": [
+      "search"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-4",
+    "assignee_id": "eng-002",
+    "story_points": 3,
+    "original_estimate_hours": 4,
+    "actual_effort_hours": 7,
+    "status": "completed",
+    "created_at": "2026-09-08T10:00:00Z",
+    "started_at": "2026-09-15T09:00:00Z",
+    "completed_at": "2026-09-16T17:30:00Z"
+  },
+  {
+    "id": "story-115",
+    "jira_key": "PROP-115",
+    "title": "Upgrade SQLAlchemy to 2.0 style queries",
+    "description": "Migrate repositories and query builders to the SQLAlchemy 2.0 select() API.",
+    "acceptance_criteria": null,
+    "issue_type": "story",
+    "category": "maintenance",
+    "labels": [
+      "python",
+      "sqlalchemy"
+    ],
+    "components": [
+      "apartments",
+      "search",
+      "common"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-4",
+    "assignee_id": "eng-003",
+    "story_points": 5,
+    "original_estimate_hours": 6,
+    "actual_effort_hours": 10,
+    "status": "completed",
+    "created_at": "2026-09-09T10:00:00Z",
+    "started_at": "2026-09-16T09:00:00Z",
+    "completed_at": "2026-09-18T17:30:00Z"
+  },
+  {
+    "id": "story-116",
+    "jira_key": "PROP-116",
+    "title": "Improve search query performance with database indexes",
+    "description": "Add indexes for the city and price columns used in search.",
+    "acceptance_criteria": [
+      "Search on city and price uses indexes",
+      "p95 search latency is below 200 ms on seed data"
+    ],
+    "issue_type": "story",
+    "category": "performance",
+    "labels": [
+      "sqlalchemy"
+    ],
+    "components": [
+      "search",
+      "apartments"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-4",
+    "assignee_id": "eng-002",
+    "story_points": 3,
+    "original_estimate_hours": 4,
+    "actual_effort_hours": 6,
+    "status": "completed",
+    "created_at": "2026-09-08T10:00:00Z",
+    "started_at": "2026-09-17T09:00:00Z",
+    "completed_at": "2026-09-18T17:30:00Z"
+  },
+  {
+    "id": "story-210",
+    "jira_key": "BOOK-210",
+    "title": "Retry with backoff for external HTTP calls",
+    "description": "Retry transient failures from external APIs with exponential backoff.",
+    "acceptance_criteria": [
+      "Transient 5xx responses and timeouts are retried up to 3 times",
+      "Retries use exponential backoff with jitter"
+    ],
+    "issue_type": "story",
+    "category": "integration",
+    "labels": [
+      "python",
+      "httpx"
+    ],
+    "components": [
+      "integrations"
+    ],
+    "team_id": "team-integrations",
+    "sprint_id": "team-integrations-sprint-4",
+    "assignee_id": "eng-004",
+    "story_points": 2,
+    "original_estimate_hours": 3,
+    "actual_effort_hours": 5,
+    "status": "completed",
+    "created_at": "2026-09-09T10:00:00Z",
+    "started_at": "2026-09-14T09:00:00Z",
+    "completed_at": "2026-09-15T17:30:00Z"
+  },
+  {
+    "id": "story-211",
+    "jira_key": "BOOK-211",
+    "title": "Cancel booking with refund",
+    "description": "Guests can cancel a booking and receive a deposit refund according to policy.",
+    "acceptance_criteria": [
+      "Cancelling more than 48 hours before check-in refunds the full deposit",
+      "Refund failures are retried and reported",
+      "Cancelled bookings free the dates"
+    ],
+    "issue_type": "story",
+    "category": "feature",
+    "labels": [
+      "python",
+      "payments-api"
+    ],
+    "components": [
+      "bookings",
+      "integrations"
+    ],
+    "team_id": "team-integrations",
+    "sprint_id": "team-integrations-sprint-4",
+    "assignee_id": "eng-005",
+    "story_points": 5,
+    "original_estimate_hours": 6,
+    "actual_effort_hours": 11,
+    "status": "completed",
+    "created_at": "2026-09-08T10:00:00Z",
+    "started_at": "2026-09-15T09:00:00Z",
+    "completed_at": "2026-09-17T17:30:00Z"
+  },
+  {
+    "id": "story-212",
+    "jira_key": "BOOK-212",
+    "title": "Bug: token expiry not enforced on one endpoint",
+    "description": "Expired access tokens were accepted by the profile endpoint.",
+    "acceptance_criteria": [
+      "Expired tokens are rejected on all protected endpoints",
+      "A regression test is added"
+    ],
+    "issue_type": "bug",
+    "category": "security",
+    "labels": [
+      "jwt"
+    ],
+    "components": [
+      "auth"
+    ],
+    "team_id": "team-integrations",
+    "sprint_id": "team-integrations-sprint-4",
+    "assignee_id": "eng-006",
+    "story_points": 1,
+    "original_estimate_hours": 2,
+    "actual_effort_hours": 3,
+    "status": "completed",
+    "created_at": "2026-09-09T10:00:00Z",
+    "started_at": "2026-09-16T09:00:00Z",
+    "completed_at": "2026-09-17T17:30:00Z"
+  },
+  {
+    "id": "story-117",
+    "jira_key": "PROP-117",
+    "title": "Search apartments by neighbourhood",
+    "description": "Search apartments within a named neighbourhood using geocoded boundaries.",
+    "acceptance_criteria": [
+      "Search accepts a neighbourhood name",
+      "The neighbourhood is resolved through the geocoding service",
+      "Unknown neighbourhoods return an empty result with a message"
+    ],
+    "issue_type": "story",
+    "category": "feature",
+    "labels": [
+      "python",
+      "httpx",
+      "geocoding-api"
+    ],
+    "components": [
+      "search",
+      "integrations"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-5",
+    "assignee_id": "eng-002",
+    "story_points": 5,
+    "original_estimate_hours": 5,
+    "actual_effort_hours": 10,
+    "status": "completed",
+    "created_at": "2026-09-23T10:00:00Z",
+    "started_at": "2026-09-28T09:00:00Z",
+    "completed_at": "2026-09-30T17:30:00Z"
+  },
+  {
+    "id": "story-118",
+    "jira_key": "PROP-118",
+    "title": "Add cache hit and miss metrics",
+    "description": "Track cache effectiveness for the apartment and search caches.",
+    "acceptance_criteria": [
+      "Hit and miss counters are exposed per cache namespace",
+      "The dashboard query is documented"
+    ],
+    "issue_type": "story",
+    "category": "performance",
+    "labels": [
+      "redis",
+      "prometheus"
+    ],
+    "components": [
+      "caching",
+      "monitoring"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-5",
+    "assignee_id": "eng-003",
+    "story_points": 2,
+    "original_estimate_hours": 2,
+    "actual_effort_hours": 4,
+    "status": "completed",
+    "created_at": "2026-09-22T10:00:00Z",
+    "started_at": "2026-09-29T09:00:00Z",
+    "completed_at": "2026-09-30T17:30:00Z"
+  },
+  {
+    "id": "story-119",
+    "jira_key": "PROP-119",
+    "title": "Add apartment availability calendar",
+    "description": "Show available and booked dates for each apartment.",
+    "acceptance_criteria": [
+      "The calendar shows booked dates for the next 90 days",
+      "The calendar respects cancelled bookings"
+    ],
+    "issue_type": "story",
+    "category": "feature",
+    "labels": [
+      "python",
+      "sqlalchemy"
+    ],
+    "components": [
+      "apartments",
+      "bookings"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-5",
+    "assignee_id": "eng-003",
+    "story_points": 8,
+    "original_estimate_hours": 8,
+    "actual_effort_hours": 12,
+    "status": "completed",
+    "created_at": "2026-09-23T10:00:00Z",
+    "started_at": "2026-09-30T09:00:00Z",
+    "completed_at": "2026-10-01T17:30:00Z"
+  },
+  {
+    "id": "story-120",
+    "jira_key": "PROP-120",
+    "title": "Bug: stale availability served from apartment cache",
+    "description": "Apartment details showed outdated availability after a booking was made.",
+    "acceptance_criteria": [
+      "Creating or cancelling a booking invalidates the apartment cache entry",
+      "A regression test reproduces the stale read"
+    ],
+    "issue_type": "bug",
+    "category": "performance",
+    "labels": [
+      "redis"
+    ],
+    "components": [
+      "caching",
+      "bookings"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-5",
+    "assignee_id": "eng-001",
+    "story_points": 2,
+    "original_estimate_hours": 2,
+    "actual_effort_hours": 5,
+    "status": "completed",
+    "created_at": "2026-09-22T10:00:00Z",
+    "started_at": "2026-10-01T09:00:00Z",
+    "completed_at": "2026-10-05T17:30:00Z"
+  },
+  {
+    "id": "story-213",
+    "jira_key": "BOOK-213",
+    "title": "Cache geocoding lookups",
+    "description": "Cache geocoding responses to reduce external API calls and cost.",
+    "acceptance_criteria": [
+      "Geocoding results are cached for 24 hours",
+      "Cache misses fall back to the API",
+      "The cache key normalizes address formatting"
+    ],
+    "issue_type": "story",
+    "category": "performance",
+    "labels": [
+      "python",
+      "redis",
+      "geocoding-api"
+    ],
+    "components": [
+      "integrations",
+      "caching"
+    ],
+    "team_id": "team-integrations",
+    "sprint_id": "team-integrations-sprint-5",
+    "assignee_id": "eng-004",
+    "story_points": 3,
+    "original_estimate_hours": 3,
+    "actual_effort_hours": 5,
+    "status": "completed",
+    "created_at": "2026-09-23T10:00:00Z",
+    "started_at": "2026-09-28T09:00:00Z",
+    "completed_at": "2026-09-29T17:30:00Z"
+  },
+  {
+    "id": "story-214",
+    "jira_key": "BOOK-214",
+    "title": "Payment status webhook",
+    "description": "Receive asynchronous payment status updates from the payment provider.",
+    "acceptance_criteria": [
+      "The webhook verifies the provider signature",
+      "Booking status updates on payment success or failure",
+      "Duplicate webhook deliveries are ignored"
+    ],
+    "issue_type": "story",
+    "category": "integration",
+    "labels": [
+      "python",
+      "fastapi",
+      "payments-api"
+    ],
+    "components": [
+      "integrations",
+      "bookings"
+    ],
+    "team_id": "team-integrations",
+    "sprint_id": "team-integrations-sprint-5",
+    "assignee_id": "eng-004",
+    "story_points": 5,
+    "original_estimate_hours": 5,
+    "actual_effort_hours": 8,
+    "status": "completed",
+    "created_at": "2026-09-22T10:00:00Z",
+    "started_at": "2026-09-29T09:00:00Z",
+    "completed_at": "2026-10-01T17:30:00Z"
+  },
+  {
+    "id": "story-215",
+    "jira_key": "BOOK-215",
+    "title": "Spike: evaluate SMS notification provider",
+    "description": "Assess SMS providers for booking reminders.",
+    "acceptance_criteria": [
+      "Shortlist of two providers with a cost estimate"
+    ],
+    "issue_type": "spike",
+    "category": "research",
+    "labels": [
+      "sms"
+    ],
+    "components": [
+      "notifications"
+    ],
+    "team_id": "team-integrations",
+    "sprint_id": "team-integrations-sprint-5",
+    "assignee_id": "eng-005",
+    "story_points": 2,
+    "original_estimate_hours": 3,
+    "actual_effort_hours": 3,
+    "status": "completed",
+    "created_at": "2026-09-23T10:00:00Z",
+    "started_at": "2026-09-30T09:00:00Z",
+    "completed_at": "2026-10-01T17:30:00Z"
+  },
+  {
+    "id": "story-121",
+    "jira_key": "PROP-121",
+    "title": "Add TTL configuration for cached responses",
+    "description": "Make cache TTLs configurable per cache namespace.",
+    "acceptance_criteria": [
+      "The TTL for each cache namespace is configurable",
+      "Defaults preserve the current behaviour"
+    ],
+    "issue_type": "story",
+    "category": "feature",
+    "labels": [
+      "python",
+      "redis"
+    ],
+    "components": [
+      "caching",
+      "common"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-6",
+    "assignee_id": "eng-003",
+    "story_points": 1,
+    "original_estimate_hours": 2,
+    "actual_effort_hours": 3,
+    "status": "completed",
+    "created_at": "2026-10-07T10:00:00Z",
+    "started_at": "2026-10-12T09:00:00Z",
+    "completed_at": "2026-10-13T17:30:00Z"
+  },
+  {
+    "id": "story-122",
+    "jira_key": "PROP-122",
+    "title": "Track search latency",
+    "description": "Record search latency per filter combination.",
+    "acceptance_criteria": [
+      "A search latency histogram is exposed on /metrics",
+      "Labels include filter types but not raw values"
+    ],
+    "issue_type": "story",
+    "category": "performance",
+    "labels": [
+      "prometheus"
+    ],
+    "components": [
+      "search",
+      "monitoring"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-6",
+    "assignee_id": "eng-002",
+    "story_points": 2,
+    "original_estimate_hours": 2,
+    "actual_effort_hours": 3,
+    "status": "completed",
+    "created_at": "2026-10-06T10:00:00Z",
+    "started_at": "2026-10-13T09:00:00Z",
+    "completed_at": "2026-10-14T17:30:00Z"
+  },
+  {
+    "id": "story-123",
+    "jira_key": "PROP-123",
+    "title": "Full-text search on apartment descriptions",
+    "description": "Search apartment titles and descriptions by keyword.",
+    "acceptance_criteria": [
+      "Keyword search matches title and description",
+      "Results are ranked by relevance",
+      "Keyword search works together with existing filters and cached results"
+    ],
+    "issue_type": "story",
+    "category": "feature",
+    "labels": [
+      "python",
+      "sqlalchemy"
+    ],
+    "components": [
+      "search"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-6",
+    "assignee_id": "eng-002",
+    "story_points": 5,
+    "original_estimate_hours": 6,
+    "actual_effort_hours": 11,
+    "status": "completed",
+    "created_at": "2026-10-07T10:00:00Z",
+    "started_at": "2026-10-14T09:00:00Z",
+    "completed_at": "2026-10-16T17:30:00Z"
+  },
+  {
+    "id": "story-124",
+    "jira_key": "PROP-124",
+    "title": "Spike: evaluate Elasticsearch for search",
+    "description": "Assess whether a dedicated search engine is needed for apartment search.",
+    "acceptance_criteria": [
+      "Benchmark of current search against an Elasticsearch prototype",
+      "Recommendation is documented"
+    ],
+    "issue_type": "spike",
+    "category": "research",
+    "labels": [
+      "elasticsearch"
+    ],
+    "components": [
+      "search"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-6",
+    "assignee_id": "eng-001",
+    "story_points": 3,
+    "original_estimate_hours": 4,
+    "actual_effort_hours": 4,
+    "status": "completed",
+    "created_at": "2026-10-06T10:00:00Z",
+    "started_at": "2026-10-15T09:00:00Z",
+    "completed_at": "2026-10-16T17:30:00Z"
+  },
+  {
+    "id": "story-125",
+    "jira_key": "PROP-125",
+    "title": "Validate apartment address on create",
+    "description": "Validate and geocode addresses when landlords create listings.",
+    "acceptance_criteria": [
+      "Invalid addresses are rejected with a helpful message",
+      "Valid addresses store coordinates"
+    ],
+    "issue_type": "story",
+    "category": "feature",
+    "labels": [
+      "python",
+      "geocoding-api"
+    ],
+    "components": [
+      "apartments",
+      "integrations"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-6",
+    "assignee_id": "eng-003",
+    "story_points": 3,
+    "original_estimate_hours": 3,
+    "actual_effort_hours": 6,
+    "status": "completed",
+    "created_at": "2026-10-07T10:00:00Z",
+    "started_at": "2026-10-12T09:00:00Z",
+    "completed_at": "2026-10-13T17:30:00Z"
+  },
+  {
+    "id": "story-126",
+    "jira_key": "PROP-126",
+    "title": "Document caching conventions",
+    "description": "Write team documentation on cache key naming and TTL conventions.",
+    "acceptance_criteria": [
+      "Conventions page published in the team wiki"
+    ],
+    "issue_type": "task",
+    "category": "maintenance",
+    "labels": [
+      "redis"
+    ],
+    "components": [
+      "caching"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-6",
+    "assignee_id": "eng-001",
+    "story_points": 1,
+    "original_estimate_hours": 1,
+    "actual_effort_hours": null,
+    "status": "completed",
+    "created_at": "2026-10-06T10:00:00Z",
+    "started_at": "2026-10-13T09:00:00Z",
+    "completed_at": "2026-10-14T17:30:00Z"
+  },
+  {
+    "id": "story-216",
+    "jira_key": "BOOK-216",
+    "title": "Notification preferences",
+    "description": "Guests choose which notifications they receive.",
+    "acceptance_criteria": [
+      "Guests can opt out of reminder emails",
+      "Booking confirmations are always sent"
+    ],
+    "issue_type": "story",
+    "category": "feature",
+    "labels": [
+      "python",
+      "fastapi"
+    ],
+    "components": [
+      "notifications",
+      "auth"
+    ],
+    "team_id": "team-integrations",
+    "sprint_id": "team-integrations-sprint-6",
+    "assignee_id": "eng-005",
+    "story_points": 3,
+    "original_estimate_hours": 5,
+    "actual_effort_hours": 6,
+    "status": "completed",
+    "created_at": "2026-10-07T10:00:00Z",
+    "started_at": "2026-10-12T09:00:00Z",
+    "completed_at": "2026-10-13T17:30:00Z"
+  },
+  {
+    "id": "story-217",
+    "jira_key": "BOOK-217",
+    "title": "Bug: duplicate confirmation emails",
+    "description": "Some guests received two confirmation emails for one booking.",
+    "acceptance_criteria": [
+      "Exactly one confirmation email is sent per booking",
+      "An idempotency key prevents duplicate sends"
+    ],
+    "issue_type": "bug",
+    "category": "maintenance",
+    "labels": [
+      "smtp"
+    ],
+    "components": [
+      "notifications"
+    ],
+    "team_id": "team-integrations",
+    "sprint_id": "team-integrations-sprint-6",
+    "assignee_id": "eng-005",
+    "story_points": 1,
+    "original_estimate_hours": 2,
+    "actual_effort_hours": 4,
+    "status": "completed",
+    "created_at": "2026-10-06T10:00:00Z",
+    "started_at": "2026-10-13T09:00:00Z",
+    "completed_at": "2026-10-14T17:30:00Z"
+  },
+  {
+    "id": "story-218",
+    "jira_key": "BOOK-218",
+    "title": "Add circuit breaker to payment client",
+    "description": "Stop calling the payment provider temporarily after repeated failures.",
+    "acceptance_criteria": [
+      "The circuit opens after 5 consecutive failures",
+      "Bookings return a clear error while the circuit is open"
+    ],
+    "issue_type": "story",
+    "category": "integration",
+    "labels": [
+      "python",
+      "httpx",
+      "payments-api"
+    ],
+    "components": [
+      "integrations"
+    ],
+    "team_id": "team-integrations",
+    "sprint_id": "team-integrations-sprint-6",
+    "assignee_id": "eng-004",
+    "story_points": 3,
+    "original_estimate_hours": 4,
+    "actual_effort_hours": 6,
+    "status": "completed",
+    "created_at": "2026-10-07T10:00:00Z",
+    "started_at": "2026-10-14T09:00:00Z",
+    "completed_at": "2026-10-15T17:30:00Z"
+  },
+  {
+    "id": "story-219",
+    "jira_key": "BOOK-219",
+    "title": "Role-based access for landlords",
+    "description": "Restrict listing management to landlords and admins.",
+    "acceptance_criteria": [
+      "Only landlords can modify their own listings",
+      "Admins can modify any listing",
+      "Forbidden actions return 403"
+    ],
+    "issue_type": "story",
+    "category": "security",
+    "labels": [
+      "python",
+      "fastapi",
+      "jwt"
+    ],
+    "components": [
+      "auth",
+      "apartments"
+    ],
+    "team_id": "team-integrations",
+    "sprint_id": "team-integrations-sprint-6",
+    "assignee_id": "eng-006",
+    "story_points": 5,
+    "original_estimate_hours": 6,
+    "actual_effort_hours": 9,
+    "status": "completed",
+    "created_at": "2026-10-06T10:00:00Z",
+    "started_at": "2026-10-15T09:00:00Z",
+    "completed_at": "2026-10-16T17:30:00Z"
+  },
+  {
+    "id": "story-220",
+    "jira_key": "BOOK-220",
+    "title": "Add booking history endpoint",
+    "description": "Guests can list their past and upcoming bookings.",
+    "acceptance_criteria": [
+      "The endpoint returns bookings for the authenticated guest",
+      "Results are paginated"
+    ],
+    "issue_type": "story",
+    "category": "feature",
+    "labels": [
+      "python",
+      "fastapi"
+    ],
+    "components": [
+      "bookings"
+    ],
+    "team_id": "team-integrations",
+    "sprint_id": "team-integrations-sprint-6",
+    "assignee_id": "eng-005",
+    "story_points": 2,
+    "original_estimate_hours": 3,
+    "actual_effort_hours": 3,
+    "status": "completed",
+    "created_at": "2026-10-07T10:00:00Z",
+    "started_at": "2026-10-12T09:00:00Z",
+    "completed_at": "2026-10-13T17:30:00Z"
+  },
+  {
+    "id": "story-127",
+    "jira_key": "PROP-127",
+    "title": "Implement caching for the apartment search API",
+    "description": "Implement caching for the apartment search API to improve response time.",
+    "acceptance_criteria": [
+      "Search responses are cached",
+      "Response time for repeated searches improves"
+    ],
+    "issue_type": "story",
+    "category": "performance",
+    "labels": [
+      "python",
+      "fastapi",
+      "redis"
+    ],
+    "components": [
+      "search",
+      "caching"
+    ],
+    "team_id": "team-backend",
+    "sprint_id": "team-backend-sprint-7",
+    "assignee_id": "eng-001",
+    "story_points": 2,
+    "original_estimate_hours": 3,
+    "actual_effort_hours": null,
+    "status": "in_progress",
+    "created_at": "2026-10-21T10:00:00Z",
+    "started_at": "2026-10-26T09:00:00Z",
+    "completed_at": null
+  },
+  {
+    "id": "story-221",
+    "jira_key": "BOOK-221",
+    "title": "Send SMS booking reminders",
+    "description": "Send booking reminders by SMS in addition to email.",
+    "acceptance_criteria": [
+      "Guests with a verified phone number receive an SMS reminder 24 hours before check-in"
+    ],
+    "issue_type": "story",
+    "category": "feature",
+    "labels": [
+      "python",
+      "sms"
+    ],
+    "components": [
+      "notifications"
+    ],
+    "team_id": "team-integrations",
+    "sprint_id": "team-integrations-sprint-7",
+    "assignee_id": "eng-005",
+    "story_points": 3,
+    "original_estimate_hours": 5,
+    "actual_effort_hours": null,
+    "status": "todo",
+    "created_at": "2026-10-21T10:00:00Z",
+    "started_at": null,
+    "completed_at": null
+  }
+]

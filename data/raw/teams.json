@@ -1,0 +1,12 @@
+[
+  {
+    "id": "team-backend",
+    "name": "Platform Backend",
+    "point_scale": "fibonacci"
+  },
+  {
+    "id": "team-integrations",
+    "name": "Bookings & Integrations",
+    "point_scale": "fibonacci"
+  }
+]
