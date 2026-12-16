@@ -1,1 +1,30 @@
+# Virtual environment
 .venv/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated data (safe to delete, rebuilt from data/raw)
+data/processed/
+
+# Secrets
+.env
+
+# Personal learning notes and local launchers (not part of the project)
+ARCHITECTURE.md
+CHEAT_SHEET.md
+GIT_BASH_COMMANDS.txt
+GRAPH_DATABASE_GUIDE.md
+HOW_TO_LEARN.md
+LEARNING_GUIDE.md
+LLM_INTEGRATION_PLAN.md
+MENTOR_PRESENTATION.md
+demo.py
+learn.py
+test_multiple_sprints.py
+run_dashboard_persistent.py
+extras/
+*.bat
+*.vbs
